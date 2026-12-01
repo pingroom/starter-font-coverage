@@ -1,0 +1,91 @@
+{
+  "auditId": "ui-fonts-v1",
+  "title": "UI font coverage",
+  "context": "Identify the font stack in the build.",
+  "texts": [
+    {
+      "id": "greeting",
+      "text": "A😀é\n"
+    }
+  ],
+  "fonts": [
+    {
+      "id": "ui",
+      "reference": "Fictional UI font revision1",
+      "fontSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "numGlyphs": 32,
+      "subtable": {
+        "platformId": 3,
+        "encodingId": 10,
+        "format": 12
+      },
+      "mappings": [
+        {
+          "codePoint": 65,
+          "glyphId": 4
+        },
+        {
+          "codePoint": 233,
+          "glyphId": 0
+        },
+        {
+          "codePoint": 128512,
+          "glyphId": 0
+        }
+      ]
+    },
+    {
+      "id": "symbols",
+      "reference": "Fictional fallback font revision1",
+      "fontSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "numGlyphs": 32,
+      "subtable": {
+        "platformId": 0,
+        "encodingId": 4,
+        "format": 12
+      },
+      "mappings": [
+        {
+          "codePoint": 65,
+          "glyphId": 20
+        },
+        {
+          "codePoint": 233,
+          "glyphId": 8
+        },
+        {
+          "codePoint": 128512,
+          "glyphId": 9
+        }
+      ]
+    }
+  ],
+  "stacks": [
+    {
+      "id": "basic",
+      "label": "UI only",
+      "reference": "Build manifest: basic",
+      "fontIds": [
+        "ui"
+      ]
+    },
+    {
+      "id": "full",
+      "label": "UI then fallback",
+      "reference": "Build manifest: full",
+      "fontIds": [
+        "ui",
+        "symbols"
+      ]
+    },
+    {
+      "id": "reverse",
+      "label": "Fallback then UI",
+      "reference": "Build manifest: fallback first",
+      "fontIds": [
+        "symbols",
+        "ui"
+      ]
+    }
+  ]
+}
